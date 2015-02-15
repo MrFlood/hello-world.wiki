@@ -6,3 +6,9 @@ This is my first step to freedom.
     puts 'bar'
   end
 ```
+
+```python
+    print ('hihihi')
+    if true :
+         a=3
+```
